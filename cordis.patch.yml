@@ -1,0 +1,15 @@
+- insert:
+    - id: ds-turn-notify
+      name: ds-turn-notify
+      config:
+        enabled: true
+        sound: true
+        soundPath: ''
+        toast: true
+        onlyMainSession: true
+        debounceMs: 800
+        turnDone: true
+        approval: true
+        title: 'DSH 提醒'
+        notifyOnlyWhenHidden: true
+        showTitle: true
