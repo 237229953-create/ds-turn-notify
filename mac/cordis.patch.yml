@@ -1,0 +1,15 @@
+- insert:
+    - id: ds-turn-notify-mac
+      name: ds-turn-notify-mac
+      config:
+        enabled: true
+        sound: true
+        soundPath: ''
+        toast: true
+        onlyMainSession: true
+        debounceMs: 800
+        turnDone: true
+        approval: true
+        title: 'DSH 提醒'
+        notifyOnlyWhenHidden: true
+        showTitle: true

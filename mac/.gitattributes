@@ -1,0 +1,2 @@
+# 全部文本文件统一 LF 入库:macOS/Linux 上 clone 即可直接使用
+* text=auto eol=lf
